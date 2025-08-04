@@ -1,0 +1,6 @@
+Write a class BudgetExample which takes following inputs from console using Scanner class object
+and calculate total cost for the groceries purchased.
+1.price of rice in float
+2.price of wheat flour in float
+3.price of oil in float
+Print the total cost.in float.
